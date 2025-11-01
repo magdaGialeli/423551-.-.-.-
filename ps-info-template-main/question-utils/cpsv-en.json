@@ -1,0 +1,86 @@
+{
+    "PublicService": {
+        "name": "Means of authentication, identification and signature",
+        "evidence": [
+            {
+                "id": 1,
+                "evs": [
+                    {
+                        "id": "ev0001",
+                        "type": "Evidence",
+                        "name": "Detailed CV",
+                        "description": "Detailed CV of the candidate."
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "evs": [
+                    {
+                        "id": "ev0002",
+                        "type": "Evidence",
+                        "name": "Copies of academic qualifications",
+                        "description": "Copies of all academic qualifications held by the candidate"
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "evs": [
+                    {
+                        "id": "ev0003",
+                        "type": "Evidence",
+                        "name": "Short memorandum of the proposed doctoral thesis",
+                        "description": "Short memorandum describing the proposed doctoral thesis"
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "evs": [
+                    {
+                        "id": "ev0004",
+                        "type": "Evidence",
+                        "name": "Report of prioritized research interests and priorities",
+                        "description": "Report on the candidate's research interests and priorities"
+                    }
+                ]
+            },
+            {
+                "id": 5,
+                "evs": [
+                    {
+                        "id": "ev0005",
+                        "type": "Evidence",
+                        "name": "At least two letters of recommendation",
+                        "description": "Two or more letters of recommendation from competent professors or colleagues."
+                    }
+                ]
+            },
+            {
+                "id": 6,
+                "evs": [
+                   {
+                        "id": "ev0006_1",
+                        "type": "Evidence",
+                        "name": "English Certificate C2",
+                        "description": "Provided if the candidate's choice is 1."
+                    },
+                    {
+                        "id": "ev0006_2",
+                        "type": "Evidence",
+                        "name": "Degree in English Language or Literature, or an academically equivalent or equivalent degree from a domestic or foreign school, in a corresponding specialty",
+                        "description": "Provided if the candidate's choice is 2."
+                    },
+                    {
+                        "id": "ev0006_3",
+                        "type": "Evidence",
+                        "name": "English language certificate from an institution",
+                        "description": "Provided if the candidate's choice is 3 or 4, confirming that the studies were conducted in English."
+                    }
+                ]
+            }   
+          
+        ]
+    }
+}

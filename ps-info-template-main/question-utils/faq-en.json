@@ -1,0 +1,27 @@
+[
+    {
+        "id": 0,
+        "question": "Where can I apply?",
+        "answer": "The application is submitted to the Secretariat of the Department of Business Organization and Administration of the Athens University of Economics, either in person, by e-mail, or by post."
+    },
+    {
+        "id": 1,
+        "question": "Is there a cost for the procedure?",
+        "answer": "No, the doctoral candidate selection process is provided at no cost."    
+    },
+    {
+        "id": 2,
+        "question": "How long does it take until I am informed of the result?",
+        "answer": "The process takes from 10 to 60 days, depending on the number of applications and committee meetings."    
+    },
+    {
+        "id": 3,
+        "question": "What happens if my application is rejected?",
+        "answer": "You can submit a request for treatment or a hierarchical appeal for a review of the decision by the Department."    
+    },
+    {
+        "id": 4,
+        "question": "Where can I find more information?",
+        "answer": "More information is provided on the official gov.gr page: https://www.gov.gr/."  
+    }
+]

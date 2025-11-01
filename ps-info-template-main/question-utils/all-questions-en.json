@@ -1,0 +1,95 @@
+[
+    {
+        "id": 0,
+        "question": "Do you hold a postgraduate degree from a domestic Higher Education Institution (HEI)?;",
+        "options":["Yes","No"],
+        "next": {
+            "1": 3,  
+            "2": 1      
+        }
+    },
+    {
+        "id": 1,
+        "question": "Do you own any of the following?",
+        "options":["Postgraduate diploma awarded by a Higher Education Institution abroad",
+        "Degree of an undergraduate study program of a HEI of at least five years duration corresponding to three hundred (300) credit units of the European Credit Transfer and Accumulation System (ECTS) and holder of a Single and indivisible postgraduate degree in accordance with article 78 of Law 4957/2022",
+        "None of the above"],
+        "next": {
+            "1": 2,  
+            "2": 4,
+            "3": "end"      
+        }
+    },
+    {
+        "id": 2,
+        "question": "Is it recognized by the DOATAP?",
+        "options":["Yes", "No"],
+        "next": {
+            "1": 3,  
+            "2": "end"      
+        }
+    },
+    {
+        "id": 3,
+        "question": "What undergraduate degree do you have?",
+        "options":["Less than 7", "7", "Greater than 7"],
+        "next": {
+            "1": "end",  
+            "2": 6,
+            "3": 6      
+        }
+    }
+    ,
+    {
+        "id": 4,
+        "question": "What undergraduate degree do you have?",
+        "options":["Less than 7", "7", "Greater than 7"],
+        "next": {
+            "1": "end",  
+            "2": 5,
+            "3": 5      
+        }    
+    },
+    {
+        "id": 5,
+        "question": "Is your undergraduate degree relevant to the subject of the doctoral thesis to be written?",
+        "options":["Yes",
+                   "No"],
+        "next": {
+            "1": 7,  
+            "2": "end"     
+        }    
+
+    },
+    {
+        "id": 6,
+        "question": "Is at least one of your titles relevant to the subject of your doctoral thesis?",
+        "options":["Yes, the undergraduate degree",
+                    "Yes, the graduate degree",
+                    "Yes, both the undergraduate and graduate degrees",
+                    "No, neither"],
+        "next": {
+            "1": 7,
+            "2": 7,
+            "3": 7,  
+            "4": "end"     
+        }            
+
+    },
+    {
+        "id": 7,
+        "question": "Which of the following certifies excellent knowledge of the English language?",
+        "options":["Certificate of language proficiency level C2",
+                    "Degree or diploma in English Language and Literature, or an academically equivalent/equivalent title from domestic or foreign schools, in a corresponding specialty",
+                    "Degree (undergraduate, postgraduate or PhD) from any recognized higher education institution abroad, with the language of study being English",
+                    "Postgraduate diploma in collaboration between a Greek and a recognized foreign institution or a domestic postgraduate where the language of instruction, examinations and work was English",
+                    "None of the above"],
+        "next":{
+            "1": "submit",
+            "2": "submit",
+            "3": "submit",
+            "4": "submit",
+            "5": "end"
+        }
+    }
+]
